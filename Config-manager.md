@@ -11,3 +11,6 @@ then api grpc server sends configs for api (including configs for logger, plans,
 
 To run in local: 
 `go run cmd/config-manager/main.go -p cmd/config-manager/config/conf.local.yaml`
+
+***
+_Updated at 09.19.2019 by [Vitalii](https://github.com/yurchenkovr)_
