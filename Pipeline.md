@@ -2,7 +2,7 @@
 
 It is service where we upload pipelines using kubeflow's features such as `experiment`, `job` and `run`.
 
-* `Experiment` is like a wrap where we create `runs` and `jobs`.
+* `Experiment` is like a container where we create `runs` and `jobs`.
 * `run` is our workflow with pipeline.
 * `job` is scheduleworkflow - run which runs at a certain frequency.
 * `category` contains controllers to attach a specific category to the pipeline. 
