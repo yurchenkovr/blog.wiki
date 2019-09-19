@@ -1,6 +1,6 @@
 # Pipeline
 
-It is service where we upload pipelines using kubeflow's features such as `experiment`, `category`, `job` and `run`.
+It is service where we upload pipelines using kubeflow's features such as `experiment`, `job` and `run`.
 
 * `Experiment` is like a wrap where we create `runs` and `jobs`.
 * `run` is our workflow with pipeline.
