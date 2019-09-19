@@ -1,6 +1,6 @@
 # Pipeline
 
-It is service where we upload pipelines using kubeflow's features such as `experiment`, `job` and `run`.
+It is microservice where we upload pipelines using kubeflow's features such as `experiment`, `job` and `run`.
 
 * `Experiment` is like a container where we create `runs` and `jobs`.
 * `run` is Argo Workflow that we create by running pipeline.
