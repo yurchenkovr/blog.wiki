@@ -11,3 +11,7 @@ Here are the controllers responsible for: activity, authorization, changing emai
 `go run cmd/config-manager/main.go -p cmd/config-manager/config/conf.local.yaml`
 2. Run API microservice to start:<br />
 `go run cmd/api/main.go -p ./config/conf.local.yaml`
+
+***
+
+_Updated at 09.19.2019 by [Vitalii](https://github.com/yurchenkovr)_
